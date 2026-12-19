@@ -1,0 +1,2 @@
+import { Image as ImageIcon } from 'lucide-react';
+export default function ImagePlaceholder({className=''}:{className?:string}) { return <div className={`image-placeholder ${className}`} aria-label="Product image placeholder"><ImageIcon size={22} strokeWidth={1.2}/></div>; }
